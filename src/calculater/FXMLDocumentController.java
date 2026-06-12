@@ -1,4 +1,4 @@
-package calculator;
+package calculater;
 
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;

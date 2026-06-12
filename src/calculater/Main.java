@@ -1,4 +1,4 @@
-package calculater;
+package calculator;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
@@ -10,9 +10,11 @@ public class Main extends Application {
 
     @Override
     public void start(Stage stage) throws Exception {
-        Parent root = FXMLLoader.load(getClass().getResource("FXMLDocument.fxml"));
-        Scene scene = new Scene(root);
+        Parent root = FXMLLoader.load(
+                getClass().getResource("/calculater/FXMLDocument.fxml")
+        );
 
+        Scene scene = new Scene(root);
         stage.setTitle("Calculator");
         stage.setScene(scene);
         stage.show();
